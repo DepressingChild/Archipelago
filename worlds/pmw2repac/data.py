@@ -464,11 +464,126 @@ level_data = {
             "checkpoint": 3,
         },
         "Collectibles": {
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "Above rock by ghosts 1": {
+                    "id": 1,
+                    "checkpoint": 2,
+                },
+                "Above rock by ghosts 2": {
+                    "id": 2,
+                    "checkpoint": 2,
+                },
+                "Floating box high above water": {
+                    "id": 3,
+                    "checkpoint": 2,
+                    "fm_rules": "fk | dt",
+                },
+                "Floating box above water": {
+                    "id": 4,
+                    "checkpoint": 2,
+                },
+            },
+            "Strawberry": {
+                "In crevice": {
+                    "id": 1,
+                    "checkpoint": 1,
+                },
+                "Above tree": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "bb | rr",
+                },
+                "Cubs after dot-chain": {
+                    "id": 3,
+                    "checkpoint": 2,
+                },
+                "Box near cubs": {
+                    "id": 4,
+                    "checkpoint": 2,
+                },
+                "Above rock by ghosts": {
+                    "id": 5,
+                    "checkpoint": 2,
+                },
+                "Underwater": {
+                    "id": 6,
+                    "checkpoint": 3,
+                },
+                "Box by end cubs": {
+                    "id": 7,
+                    "checkpoint": 3,
+                },
+            },
+            "Orange": {
+                "Above trap 1": {
+                    "id": 1,
+                    "checkpoint": 2,
+                },
+                "Above trap 2": {
+                    "id": 2,
+                    "checkpoint": 2,
+                },
+                "Above trap 3": {
+                    "id": 3,
+                    "checkpoint": 2,
+                },
+            },
+            "Apple": {
+                "Box behind start": {
+                    "id": 1,
+                    "checkpoint": 0,
+                    "fm_rules": "bb | rr | fk | dt",
+                },
+                "Box across crevice": {
+                    "id": 2,
+                    "checkpoint": 0,
+                    "fm_rules": "bb | rr | fk | dt",
+                },
+                "Box above water": {
+                    "id": 3,
+                    "checkpoint": 2,
+                },
+                "Above pond": {
+                    "id": 4,
+                    "checkpoint": 3,
+                },
+                "Box underwater": {
+                    "id": 5,
+                    "checkpoint": 3,
+                },
+                "Box by end cubs": {
+                    "id": 6,
+                    "checkpoint": 3,
+                },
+                "Floating box by end cubs": {
+                    "id": 7,
+                    "checkpoint": 3,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "rr",
+                },
+            },
+            "Melon": {
+                "Early ledge": {
+                    "id": 1,
+                    "checkpoint": 0,
+                },
+                "High ledge": {
+                    "id": 2,
+                    "checkpoint": 2,
+                    "fm_rules": "sbb",
+                    "am_rules": "NONE",
+                },
+                "Box underwater": {
+                    "id": 3,
+                    "checkpoint": 3,
+                },
+                "Floating box by end cubs": {
+                    "id": 4,
+                    "checkpoint": 3,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "rr",
+                },
+            },
             "Galaxian": {}
         },
         "Gashapons": {
@@ -510,7 +625,7 @@ level_data = {
         },
         "Clear": {
             "checkpoint": 2,
-            "fm_rules": "bb | fk | dt | rr",
+            "fm_rules": "bb | rr | fk | dt",
         },
         "Gold Medal": {
             "checkpoint": 2,
@@ -518,11 +633,112 @@ level_data = {
             "am_rules": "bb&rr",
         },
         "Collectibles":{
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "Start above tree": {
+                    "id": 1,
+                    "checkpoint": 0,
+                },
+                "Early canyon floating box": {
+                    "id": 2,
+                    "checkpoint": 0,
+                    "fm_rules": "bb | fk | dt",
+                },
+                "Above trap near bear": {
+                    "id": 3,
+                    "checkpoint": 1,
+                },
+                "RGB near ghosts": {
+                    "id": 4,
+                    "checkpoint": 1,
+                    "fm_rules": "bb | rr | fk | dt",
+                },
+            },
+            "Strawberry": {
+                "Box in pit": {
+                    "id": 1,
+                    "checkpoint": 0,
+                    "fm_rules": "bb | fk | dt | rr",
+                },
+                "End canyon floating box": {
+                    "id": 2,
+                    "checkpoint": 2,
+                    "fm_rules": "rr | fk | dt",
+                    "am_rules": "bb",
+                },
+            },
+            "Orange": {
+                "Left start box": {
+                    "id": 1,
+                    "checkpoint": 0,
+                    "fm_rules": "bb | fk | dt | rr",
+                },
+                "Early canyon floating box": {
+                    "id": 2,
+                    "checkpoint": 0,
+                    "fm_rules": "bb | fk | dt",
+                },
+                "Box near bear": {
+                    "id": 3,
+                    "checkpoint": 1,
+                    "fm_rules": "bb | fk | dt | rr",
+                },
+            },
+            "Apple": {
+                "Early canyon box": {
+                    "id": 1,
+                    "checkpoint": 0,
+                    "fm_rules": "bb | fk | dt | rr",
+                },
+                "RGB in box": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "bb | fk | dt | rr",
+                },
+                "Pac-Dots around boxes": {
+                    "id": 3,
+                    "checkpoint": 1,
+                },
+                "Box on high ledge": {
+                    "id": 4,
+                    "checkpoint": 1,
+                    "fm_rules": "sbb",
+                    "am_rules": "fk",
+                },
+            },
+            "Melon": {
+                "Early high ledge": {
+                    "id": 1,
+                    "checkpoint": 0,
+                    "fm_rules": "sbb",
+                    "am_rules": "bb",
+                },
+                "Sequence buttons": {
+                    "id": 2,
+                    "checkpoint": 0,
+                    "fm_rules": "bb",
+                },
+                "Floating box above ledge end canyon": {
+                    "id": 3,
+                    "checkpoint": 1,
+                    "fm_rules": "rr | fk | dt",
+                    "am_rules": "bb&f | sbb",
+                },
+                "RGB on ledge": {
+                    "id": 4,
+                    "checkpoint": 2,
+                    "fm_rules": "bb | rr | fk | dt",
+                },
+                "End canyon floating box": {
+                    "id": 5,
+                    "checkpoint": 2,
+                    "fm_rules": "rr | fk | dt",
+                    "am_rules": "bb&f | sbb",
+                },
+                "End canyon above trap": {
+                    "id": 6,
+                    "checkpoint": 2,
+                },
+            },
             "Galaxian" : {
                 "Pac-Bear": {
                     "id": 0,
@@ -579,11 +795,99 @@ level_data = {
             "checkpoint": 2,
         },
         "Collectibles":{
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "Waterfall": {
+                    "id": 1,
+                    "checkpoint": 1,
+                },
+                "Floating box above pond": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "fk | dt | sbb",
+                    "am_rules": "NONE",
+                },
+                "RGB": {
+                    "id": 3,
+                    "checkpoint": 2,
+                },
+                "Over ramp": {
+                    "id": 4,
+                    "checkpoint": 2,
+                },
+            },
+            "Strawberry": {
+                "Floating box line": {
+                    "id": 1,
+                    "checkpoint": 0,
+                    "fm_rules": "fk | dt | sbb",
+                },
+                "In bush": {
+                    "id": 2,
+                    "checkpoint": 2,
+                },
+                "Over ramp": {
+                    "id": 3,
+                    "checkpoint": 2,
+                },
+            },
+            "Orange": {
+                "Above start": {
+                    "id": 1,
+                    "checkpoint": 0,
+                },
+                "Floating box line": {
+                    "id": 2,
+                    "checkpoint": 0,
+                    "fm_rules": "fk | dt | sbb",
+                },
+                "Box near waterfall": {
+                    "id": 3,
+                    "checkpoint": 1,
+                },
+                "Box underwater": {
+                    "id": 4,
+                    "checkpoint": 1,
+                },
+            },
+            "Apple": {
+                "Floating box line": {
+                    "id": 1,
+                    "checkpoint": 0,
+                    "fm_rules": "fk | dt | sbb",
+                },
+                "Floating box above pond": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "fk | dt | sbb",
+                    "am_rules": "NONE",
+                },
+                "Box underwater": {
+                    "id": 3,
+                    "checkpoint": 2,
+                },
+            },
+            "Melon": {
+                "Bear": {
+                    "id": 1,
+                    "checkpoint": 1,
+                },
+                "Box underwater": {
+                    "id": 2,
+                    "checkpoint": 1,
+                },
+                "Sequence buttons": {
+                    "id": 3,
+                    "checkpoint": 1,
+                },
+                "Ledge near RGBs": {
+                    "id": 4,
+                    "checkpoint": 2,
+                },
+                "End ledge": {
+                    "id": 5,
+                    "checkpoint": 2,
+                },
+            },
             "Galaxian" :{
                 "Underwater box": {
                     "id": 1,
@@ -669,11 +973,128 @@ level_data = {
             "am_rules": "sbb&f | dt | rr",
         },
         "Collectibles":{
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "Early B-Doings": {
+                    "id": 1,
+                    "checkpoint": 0,
+                    "fm_rules": "bb",
+                },
+                "Above B-Doing before trees": {
+                    "id": 2,
+                    "checkpoint": 0,
+                    "fm_rules": "bb",
+                },
+                "Box first tree": {
+                    "id": 3,
+                    "checkpoint": 1,
+                },
+                "Box second tree": {
+                    "id": 4,
+                    "checkpoint": 2,
+                },
+                "Second tree": {
+                    "id": 5,
+                    "checkpoint": 2,
+                },
+                "First ghosts": {
+                    "id": 6,
+                    "checkpoint": 3,
+                },
+                "Floating box high B-Doings": {
+                    "id": 7,
+                    "checkpoint": 4,
+                    "fm_rules": "fk | dt"
+                },
+            },
+            "Strawberry": {
+                "Early B-Doings": {
+                    "id": 1,
+                    "checkpoint": 0,
+                    "fm_rules": "bb",
+                },
+                "Floating box first tree": {
+                    "id": 2,
+                    "checkpoint": 1,
+                },
+                "Floating box second tree": {
+                    "id": 3,
+                    "checkpoint": 1,
+                },
+                "First ghosts": {
+                    "id": 4,
+                    "checkpoint": 3,
+                },
+                "Floating box high B-Doings": {
+                    "id": 5,
+                    "checkpoint": 4,
+                },
+            },
+            "Orange": {
+                "Early B-Doings": {
+                    "id": 1,
+                    "checkpoint": 0,
+                    "fm_rules": "bb",
+                },
+                "Box first tree": {
+                    "id": 2,
+                    "checkpoint": 1,
+                },
+                "Above B-Doings before first ghosts": {
+                    "id": 3,
+                    "checkpoint": 3,
+                },
+                "Above end B-Doings": {
+                    "id": 4,
+                    "checkpoint": 5,
+                },
+            },
+            "Apple": {
+                "Box on start ledge": {
+                    "id": 1,
+                    "checkpoint": 0,
+                    "fm_rules": "bb | rr | fk",
+                },
+                "Floating box first tree": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "fk | dt | rr",
+                    "am_rules": "NONE",
+                },
+                "First tree": {
+                    "id": 3,
+                    "checkpoint": 3,
+                },
+            },
+            "Melon": {
+                "Floating box second tree": {
+                    "id": 1,
+                    "checkpoint": 2,
+                    "fm_rules": "fk | sbb&dt",
+                    "am_rules": "dt | sbb&f",
+                },
+                "Floating box first tree": {
+                    "id": 2,
+                    "checkpoint": 3,
+                },
+                "Floating box high B-Doings": {
+                    "id": 3,
+                    "checkpoint": 4,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "NONE",
+                },
+                "Box on tree before end ghosts": {
+                    "id": 4,
+                    "checkpoint": 4,
+                },
+                "Above end B-Doings": {
+                    "id": 5,
+                    "checkpoint": 5,
+                },
+                "Box behind goal": {
+                    "id": 6,
+                    "checkpoint": 5,
+                },
+            },
             "Galaxian" :{
                 "Apple Chest": {
                     "id": 2,
@@ -736,11 +1157,116 @@ level_data = {
             "checkpoint": 6,
         },
         "Collectibles":{
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Strawberry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Orange": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Apple": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Melon": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
             "Galaxian" :{
                 "Orange Chest": {
                     "id": 3,
@@ -798,11 +1324,116 @@ level_data = {
             "checkpoint": 6,
         },
         "Collectibles":{
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Strawberry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Orange": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Apple": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Melon": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
             "Galaxian" :{
                 "Apple Chest": {
                     "id": 4,
@@ -892,11 +1523,120 @@ level_data = {
             "am_rules": "NONE",
         },
         "Collectibles":{
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Strawberry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Orange": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Apple": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Melon": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
             "Galaxian" :{
                 "Shrink Pellet Pac-Bear": {
                     "id": 5,
@@ -963,11 +1703,120 @@ level_data = {
             "am_rules": "fk",
         },
         "Collectibles":{
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Strawberry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Orange": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Apple": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Melon": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
             "Galaxian" :{
                 "Orange Chest": {
                     "id": 6,
@@ -1024,11 +1873,128 @@ level_data = {
             "fm_rules": "fk | dt",
         },
         "Collectibles":{
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Strawberry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Orange": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Apple": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Melon": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
             "Galaxian" :{
                 "Melon Chest": {
                     "id": 7,
@@ -1121,11 +2087,140 @@ level_data = {
             "am_rules": "rr",
         },
         "Collectibles":{
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Strawberry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Orange": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Apple": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Melon": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
             "Galaxian" :{
                 "Second stony room": {
                     "id": 8,
@@ -1192,11 +2287,124 @@ level_data = {
             "checkpoint": 11,
         },
         "Collectibles":{
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Strawberry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Orange": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Apple": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Melon": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
             "Galaxian" :{
                 "Apple Chest": {
                     "id": 9,
@@ -1260,11 +2468,132 @@ level_data = {
             "checkpoint": 9,
         },
         "Collectibles":{
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Strawberry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Orange": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Apple": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Melon": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
             "Galaxian" :{
                 "Cherry Chest": {
                     "id": 10,
@@ -1340,11 +2669,108 @@ level_data = {
             "checkpoint": 5,
         },
         "Collectibles":{
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Strawberry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Orange": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Apple": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Melon": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
             "Galaxian" :{
                 "Apple Chest": {
                     "id": 11,
@@ -1397,11 +2823,100 @@ level_data = {
             "checkpoint": 7,
         },
         "Collectibles":{
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Strawberry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Orange": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Apple": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Melon": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
             "Galaxian" :{
                 "Orange Chest": {
                     "id": 12,
@@ -1440,11 +2955,80 @@ level_data = {
         "Clear": {},
         "Gold Medal": {},
         "Collectibles":{
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Strawberry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Orange": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Apple": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Melon": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "Look, I don't know what you expected with these location names. 'OH! It's the fruit that's near this object after x ghost ships before this thing and after that thing!' NO. THAT'S DUMB. THESE LOCATIONS ARE DUMB. YELLOW PAC-MARINE IS DUMB. IT'S BETTER THAN THE ORIGINAL BUT STILL. Enjoy your check, I hope it's useful.": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
             "Galaxian" : {}
         },
         "Gashapons": {
@@ -1500,11 +3084,92 @@ level_data = {
             "checkpoint": 6,
         },
         "Collectibles":{
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Strawberry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Orange": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Apple": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Melon": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
             "Galaxian" :{
                 "Strawberry Chest": {
                     "id": 13,
@@ -1580,11 +3245,116 @@ level_data = {
             "checkpoint": 9,
         },
         "Collectibles": {
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Strawberry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Orange": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Apple": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Melon": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
             "Galaxian": {}
         },
         "Gashapons": {
@@ -1652,11 +3422,120 @@ level_data = {
             "checkpoint": 13,
         },
         "Collectibles":{
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Strawberry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Orange": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Apple": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Melon": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
             "Galaxian" :{
                 "Orange Chest": {
                     "id": 14,
@@ -1745,11 +3624,120 @@ level_data = {
             "checkpoint": 6,
         },
         "Collectibles": {
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Strawberry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Orange": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Apple": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Melon": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
             "Galaxian": {}
         },
         "Gashapons": {
@@ -1837,11 +3825,132 @@ level_data = {
             "checkpoint": 8,
         },
         "Collectibles": {
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Strawberry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Orange": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Apple": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Melon": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
             "Galaxian": {}
         },
         "Gashapons": {
@@ -1924,11 +4033,124 @@ level_data = {
             "fm_rules": "fk | dt",
         },
         "Collectibles": {
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Strawberry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Orange": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Apple": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Melon": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
             "Galaxian": {}
         },
         "Gashapons": {
@@ -2022,11 +4244,128 @@ level_data = {
             "checkpoint": 10,
         },
         "Collectibles": {
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Strawberry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Orange": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Apple": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Melon": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
             "Galaxian": {}
         },
         "Gashapons": {
@@ -2106,11 +4445,108 @@ level_data = {
             "checkpoint": 6,
         },
         "Collectibles": {
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Strawberry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Orange": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Apple": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Melon": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
             "Galaxian": {}
         },
         "Gashapons": {
@@ -2191,11 +4627,120 @@ level_data = {
             "checkpoint": 13,
         },
         "Collectibles": {
-            "Cherry": {},
-            "Strawberry": {},
-            "Orange": {},
-            "Apple": {},
-            "Melon": {},
+            "Cherry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Strawberry": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Orange": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Apple": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
+            "Melon": {
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+                "": {
+                    "id": 0,
+                    "checkpoint": 0,
+                },
+            },
             "Galaxian": {}
         },
         "Gashapons": {
