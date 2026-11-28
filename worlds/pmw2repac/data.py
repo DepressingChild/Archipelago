@@ -1158,113 +1158,130 @@ level_data = {
         },
         "Collectibles":{
             "Cherry": {
-                "": {
-                    "id": 0,
+                "Start": {
+                    "id": 1,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "After start B-Doings": {
+                    "id": 2,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Saw before ghosts 1": {
+                    "id": 3,
+                    "checkpoint": 2,
+                    "fm_rules": "rr",
+                    "am_rules": "fk | dt | sbb&f",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Saw before ghosts 2": {
+                    "id": 4,
+                    "checkpoint": 2,
+                    "fm_rules": "rr",
+                    "am_rules": "fk | dt | sbb&f",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Saw after ghosts 1": {
+                    "id": 5,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Saw after ghosts 2": {
+                    "id": 6,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Ramp after pressing button": {
+                    "id": 7,
+                    "checkpoint": 5,
                 },
             },
             "Strawberry": {
-                "": {
-                    "id": 0,
+                "Above start B-Doings": {
+                    "id": 1,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Hollow tree": {
+                    "id": 2,
+                    "checkpoint": 2,
+                    "fm_rules": "rr",
+                    "am_rules": "fk | dt | sbb&f",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box before ghosts": {
+                    "id": 3,
+                    "checkpoint": 2,
+                    "fm_rules": "rr",
+                    "am_rules": "fk | dt | sbb&f",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Side path floating box": {
+                    "id": 4,
+                    "checkpoint": 4,
                 },
             },
             "Orange": {
-                "": {
-                    "id": 0,
+                "First tree high branch": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "bb&rr | sbb",
+                    "am_rules": "bb&fk | bb&dt | bb&f",
                 },
-                "": {
-                    "id": 0,
+                "Above start B-Doings": {
+                    "id": 2,
                     "checkpoint": 0,
+                    "fm_rules": "bb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box by cubs": {
+                    "id": 3,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Above B-Doing hollow tree": {
+                    "id": 4,
+                    "checkpoint": 2,
+                    "fm_rules": "rr",
+                    "am_rules": "fk | dt | sbb&f",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Side path floating box": {
+                    "id": 5,
+                    "checkpoint": 4,
                 },
             },
             "Apple": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "After angled B-Doings": {
+                    "id": 1,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "First saw circle": {
+                    "id": 2,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box between circle saws": {
+                    "id": 3,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Ramp after pressing button": {
+                    "id": 4,
+                    "checkpoint": 5,
                 },
             },
             "Melon": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Top of first tree": {
+                    "id": 1,
+                    "checkpoint": 2,
+                    "fm_rules": "rr",
+                    "am_rules": "fk | dt | sbb&f",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On tree before ghosts": {
+                    "id": 2,
+                    "checkpoint": 2,
+                    "fm_rules": "rr",
+                    "am_rules": "fk | dt | sbb&f",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Ledge above circle saw": {
+                    "id": 3,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Back of tree with galaxian": {
+                    "id": 4,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Lower branch before goal": {
+                    "id": 5,
+                    "checkpoint": 6,
                 },
             },
             "Galaxian" :{
@@ -1313,7 +1330,7 @@ level_data = {
             4: {},
             5: {
                 "fm_rules": "bb&rr",
-                "am_rules": "bb&dt&f | sbb&fk&f | sbb&fk&dt"
+                "am_rules": "bb&dt&f | sbb&fk&f | sbb&fk&dt",
             },
             6: {},
         },
@@ -1325,113 +1342,129 @@ level_data = {
         },
         "Collectibles":{
             "Cherry": {
-                "": {
-                    "id": 0,
+                "Box behind start": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Short branch ledge": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "bb&rr",
+                    "am_rules": "rr | bb&f | sbb&fk",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Above saws 1": {
+                    "id": 3,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Above saws 2": {
+                    "id": 4,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Above saws 3": {
+                    "id": 5,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Above saws 4": {
+                    "id": 6,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box on tree after blue B-Doings": {
+                    "id": 7,
+                    "checkpoint": 5,
                 },
             },
             "Strawberry": {
-                "": {
-                    "id": 0,
+                "Floating box third tree": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Hollow tree": {
+                    "id": 2,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Ghost area": {
+                    "id": 3,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box before chest": {
+                    "id": 4,
+                    "checkpoint": 5,
+                    "fm_rules": "fk | dt | sbb",
+                    "am_rules": "NONE",
                 },
             },
             "Orange": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Hollow tree": {
+                    "id": 1,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box after hollow tree": {
+                    "id": 2,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box by saws": {
+                    "id": 3,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box before long rail": {
+                    "id": 4,
+                    "checkpoint": 5,
                 },
             },
             "Apple": {
-                "": {
-                    "id": 0,
+                "Floating box first tree": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "fk | dt | bb&rr | sbb&f",
+                    "am_rules": "bb&f",
                 },
-                "": {
-                    "id": 0,
+                "Floating box second tree": {
+                    "id": 2,
                     "checkpoint": 0,
+                    "fm_rules": "sbb | rr | fk | dt",
+                    "am_rules": "bb&f",
                 },
-                "": {
-                    "id": 0,
+                "Dot-chain": {
+                    "id": 3,
                     "checkpoint": 0,
+                    "fm_rules": "bb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box on second tree": {
+                    "id": 4,
+                    "checkpoint": 1,
+                    "fm_rules": "bb&rr",
+                    "am_rules": "bb&f | sbb&fk",
                 },
             },
             "Melon": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box lone tree": {
+                    "id": 1,
+                    "checkpoint": 2,
+                    "fm_rules": "bb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box on tree after hollow tree": { #I can't anymore
+                    "id": 2,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Rope slide": {
+                    "id": 3,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Ghost area": {
+                    "id": 4,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box by bats": {
+                    "id": 5,
+                    "checkpoint": 5,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box before goal": {
+                    "id": 6,
+                    "checkpoint": 6,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "NONE",
                 },
             },
             "Galaxian" :{
@@ -1480,6 +1513,7 @@ level_data = {
         "Clear": {
             "fm_rules": "bb&fk",
             "am_rules": "sbb&dt",
+            #"ag_rules": "fk", I'm not gonna torture you just yet Mr. Bubdicoot...
         },
         "Gold Medal": {
             "fm_rules": "bb&fk",
@@ -1492,6 +1526,7 @@ level_data = {
                 "id": 21,
                 "fm_rules": "bb&fk",
                 "am_rules": "sbb&dt",
+                #"ag_rules": "fk",
             },
             "Time Trial": {
                 "id": 22,
@@ -1524,117 +1559,146 @@ level_data = {
         },
         "Collectibles":{
             "Cherry": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box by button": {
+                    "id": 1,
+                    "checkpoint": 1,
+                    "fm_rules": "fk | dt | sbb",
+                    "am_rules": "rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box on small side rock": {
+                    "id": 2,
+                    "checkpoint": 2,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box in side snow": {
+                    "id": 3,
+                    "checkpoint": 3,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box next to checkpoint": {
+                    "id": 4,
+                    "checkpoint": 4,
+                    "fm_rules": "fk | dt | sbb",
+                    "am_rules": "rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Middle rams": {
+                    "id": 5,
+                    "checkpoint": 6,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box before chest": {
+                    "id": 6,
+                    "checkpoint": 6,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
             },
             "Strawberry": {
-                "": {
-                    "id": 0,
+                "On cabin": {
+                    "id": 1,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
+                "Start rams": {
+                    "id": 2,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Above B-Doings": {
+                    "id": 3,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box by lone fish": {
+                    "id": 4,
+                    "checkpoint": 2,
+                    "fm_rules": "fk | dt | sbb",
+                    "am_rules": "rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box before end ghosts": {
+                    "id": 5,
+                    "checkpoint": 9,
                 },
             },
             "Orange": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box before first ghosts": {
+                    "id": 1,
+                    "checkpoint": 3,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box by big side rock": {
+                    "id": 2,
+                    "checkpoint": 5,
+                    "fm_rules": "fk | dt | sbb",
+                    "am_rules": "rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box on big side rock": {
+                    "id": 3,
+                    "checkpoint": 5,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box after second avalanche": {
+                    "id": 4,
+                    "checkpoint": 6,
+                    "fm_rules": "fk | dt | sbb",
+                    "am_rules": "bb | rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Rocks before bomb cub": {
+                    "id": 5,
+                    "checkpoint": 8,
                 },
             },
             "Apple": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Side path dot-chain": {
+                    "id": 1,
+                    "checkpoint": 4,
+                    "fm_rules": "bb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box after side path": {
+                    "id": 2,
+                    "checkpoint": 4,
+                    "fm_rules": "fk | dt | sbb",
+                    "am_rules": "rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box before bomb cub": {
+                    "id": 3,
+                    "checkpoint": 7,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box between bomb cubs": {
+                    "id": 4,
+                    "checkpoint": 8,
+                    "fm_rules": "rr | fk | dt | sbb",
+                    "am_rules": "bb",
                 },
             },
             "Melon": {
-                "": {
-                    "id": 0,
+                "Start side path": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Bear with galaxian": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "bb&rr | bb&fk, bb&dt",
+                    "am_rules": "sbb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box across small platforms": {
+                    "id": 3,
+                    "checkpoint": 4,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Side path box with button": {
+                    "id": 4,
+                    "checkpoint": 4,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box by mid rams": {
+                    "id": 5,
+                    "checkpoint": 6,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box on end high rock": {
+                    "id": 6,
+                    "checkpoint": 10,
+                    "fm_rules": "sbb",
+                    "am_rules": "bb | rr | fk | dt",
                 },
             },
             "Galaxian" :{
@@ -1704,117 +1768,143 @@ level_data = {
         },
         "Collectibles":{
             "Cherry": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On rock between ice": {
+                    "id": 1,
+                    "checkpoint": 5,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box over gap third avalanche": {
+                    "id": 2,
+                    "checkpoint": 5,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box above ice": {
+                    "id": 3,
+                    "checkpoint": 6,
+                    "fm_rules": "fk | dt"
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Wind gusts": {
+                    "id": 4,
+                    "checkpoint": 6,
                 },
             },
             "Strawberry": {
-                "": {
-                    "id": 0,
+                "Ice after first tree": {
+                    "id": 1,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box before second dot-chain": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box ice platform landmines": {
+                    "id": 3,
+                    "checkpoint": 2,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box before bomb cub": {
+                    "id": 4,
+                    "checkpoint": 2,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Bear after ramp": {
+                    "id": 5,
+                    "checkpoint": 3,
+                    "fm_rules": "rr",
+                    "am_rules": "fk | dt | sbb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Button dot-chain": {
+                    "id": 6,
+                    "checkpoint": 3,
+                    "fm_rules": "rr",
+                    "am_rules": "NONE",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box by bomb cubs": {
+                    "id": 7,
+                    "checkpoint": 4,
                 },
             },
             "Orange": {
-                "": {
-                    "id": 0,
+                "Floating box after second tree": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "rr",
                 },
-                "": {
-                    "id": 0,
+                "Floating box over hole": {
+                    "id": 2,
                     "checkpoint": 0,
+                    "fm_rules": "fk | dt | sbb&f",
+                    "am_rules": "rr | sbb",
                 },
-                "": {
-                    "id": 0,
+                "Floating box after triple trees": {
+                    "id": 3,
                     "checkpoint": 0,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box side ice platform": {
+                    "id": 4,
+                    "checkpoint": 2,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box bomb cub side path": {
+                    "id": 5,
+                    "checkpoint": 2,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box between RGBs": {
+                    "id": 6,
+                    "checkpoint": 3,
+                    "fm_rules": "rr",
+                    "am_rules": "NONE",
                 },
             },
             "Apple": {
-                "": {
-                    "id": 0,
+                "Ice after second tree": {
+                    "id": 1,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box by RGB": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "bb | rr | fk | dt"
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Above B-Doings": {
+                    "id": 3,
+                    "checkpoint": 2,
+                    "fm_rules": "bb",
                 },
             },
             "Melon": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box over hole": {
+                    "id": 1,
+                    "checkpoint": 1,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating boc bomb cub side path": {
+                    "id": 2,
+                    "checkpoint": 2,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Ice after B-Doings": {
+                    "id": 3,
+                    "checkpoint": 2,
+                    "fm_rules": "bb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Bear after RGBs": {
+                    "id": 4,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box over gap third avalanche": {
+                    "id": 5,
+                    "checkpoint": 5,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box above ice fourth avalanche": {
+                    "id": 6,
+                    "checkpoint": 6,
+                    "fm_rules": "fk | dt",
                 },
             },
             "Galaxian" :{
@@ -1874,125 +1964,140 @@ level_data = {
         },
         "Collectibles":{
             "Cherry": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 1": {
+                    "id": 1,
+                    "checkpoint": 1,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 1 after strawberry": {
+                    "id": 2,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 1 after orange": {
+                    "id": 3,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 2": {
+                    "id": 4,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 4": {
+                    "id": 5,
+                    "checkpoint": 4,
+                    "fm_rules": "fk | dt",
                 },
             },
             "Strawberry": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 1 before orange": {
+                    "id": 1,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 1 before cherry": {
+                    "id": 2,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 1": {
+                    "id": 3,
+                    "checkpoint": 1,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Side floating box checkpoint 4": {
+                    "id": 4,
+                    "checkpoint": 4,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 4": {
+                    "id": 5,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 5": {
+                    "id": 6,
+                    "checkpoint": 5,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 5": {
+                    "id": 7,
+                    "checkpoint": 5,
+                    "fm_rules": "fk | dt",
                 },
             },
             "Orange": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 1": {
+                    "id": 1,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 1 between cherries": {
+                    "id": 2,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Side floating box checkpoint 2": {
+                    "id": 3,
+                    "checkpoint": 2,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Side floating box checkpoint 2 before cherry": {
+                    "id": 4,
+                    "checkpoint": 2,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 3": {
+                    "id": 5,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 6": {
+                    "id": 6,
+                    "checkpoint": 6,
+                    "fm_rules": "fk | dt",
                 },
             },
             "Apple": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 3": {
+                    "id": 1,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 4": {
+                    "id": 2,
+                    "checkpoint": 4,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 5": {
+                    "id": 3,
+                    "checkpoint": 5,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 6": {
+                    "id": 4,
+                    "checkpoint": 6,
                 },
             },
             "Melon": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 2": {
+                    "id": 1,
+                    "checkpoint": 2,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 3": {
+                    "id": 2,
+                    "checkpoint": 3,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 4 between ramps": {
+                    "id": 3,
+                    "checkpoint": 4,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 4 after apple": {
+                    "id": 4,
+                    "checkpoint": 4,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 5": {
+                    "id": 5,
+                    "checkpoint": 5,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 6": {
+                    "id": 6,
+                    "checkpoint": 6,
+                    "fm_rules": "fk | dt",
                 },
             },
             "Galaxian" :{
@@ -2088,137 +2193,176 @@ level_data = {
         },
         "Collectibles":{
             "Cherry": {
-                "": {
-                    "id": 0,
+                "Left tiki": {
+                    "id": 1,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
+                "Right tiki": {
+                    "id": 2,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On waterfall 1": {
+                    "id": 3,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On waterfall 2": {
+                    "id": 4,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Across ramps": {
+                    "id": 5,
+                    "checkpoint": 3,
+                    "fm_rules": "rr",
+                    "am_rules": "bb | f",
+                    "ag_rules": "NONE",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box above thin walkways": {
+                    "id": 6,
+                    "checkpoint": 4,
+                    "fm_rules": "sbb&fk | sbb&dt",
+                    "am_rules": "bb&fk | bb&dt",
+                    "ag_rules": "bb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "1 button": {
+                    "id": 7,
+                    "checkpoint": 5,
+                    "fm_rules": "bb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box by second stony": {
+                    "id": 8,
+                    "checkpoint": 7,
+                    "fm_rules": "fk | dt | sbb",
+                    "am_rules": "rr",
+                    "ag_rules": "NONE",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box after end moving platforms": {
+                    "id": 9,
+                    "checkpoint": 8,
+                    "fm_rules": "fk | dt",
                 },
             },
             "Strawberry": {
-                "": {
-                    "id": 0,
+                "Box behind start": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box by pooka plant": {
+                    "id": 2,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On waterfall": {
+                    "id": 3,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box by chrome ball": {
+                    "id": 4,
+                    "checkpoint": 6,
+                    "fm_rules": "fk | dt | sbb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box by second stony": {
+                    "id": 5,
+                    "checkpoint": 7,
+                    "fm_rules": "fk | dt | sbb",
+                    "am_rules": "rr",
+                    "ag_rules": "NONE",
                 },
             },
             "Orange": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Big tiki": {
+                    "id": 1,
+                    "checkpoint": 5,
+                    "fm_rules": "sbb",
+                    "am_rules": "bb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "2 button": {
+                    "id": 2,
+                    "checkpoint": 5,
+                    "fm_rules": "bb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box by first stony 1": {
+                    "id": 3,
+                    "checkpoint": 6,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box by first stony 2": {
+                    "id": 4,
+                    "checkpoint": 6,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box after first stony": {
+                    "id": 5,
+                    "checkpoint": 6,
+                    "fm_rules": "bb",
                 },
             },
             "Apple": {
-                "": {
-                    "id": 0,
+                "Tilting platform": {
+                    "id": 1,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box above tilting platform": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "fk | bb&dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box by pooka plants": {
+                    "id": 3,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box above thin walkways": {
+                    "id": 4,
+                    "checkpoint": 4,
+                    "fm_rules": "sbb&fk | sbb&dt",
+                    "am_rules": "bb&fk | bb&dt",
+                    "ag_rules": "bb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box side platform thin walkways": {
+                    "id": 5,
+                    "checkpoint": 4,
+                    "am_rules": "bb | fk | dt",
+                    "ag_rules": "NONE",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "3 button": {
+                    "id": 6,
+                    "checkpoint": 5,
+                    "fm_rules": "bb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Dot-chain": {
+                    "id": 7,
+                    "checkpoint": 5,
+                    "fm_rules": "bb",
                 },
             },
             "Melon": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box high ledge": {
+                    "id": 1,
+                    "checkpoint": 1,
+                    "fm_rules": "sbb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box on side platform stony room": {
+                    "id": 2,
+                    "checkpoint": 6,
+                    "fm_rules": "fk | sbb&dt&f",
+                    "am_rules": "sbb | rr | dt"
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box after second stony": {
+                    "id": 3,
+                    "checkpoint": 7,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box last hallway": {
+                    "id": 4,
+                    "checkpoint": 8,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb",
+                    "ag_rules": "NONE",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "By end ledge": {
+                    "id": 5,
+                    "checkpoint": 8,
                 },
             },
             "Galaxian" :{
@@ -2288,121 +2432,142 @@ level_data = {
         },
         "Collectibles":{
             "Cherry": {
-                "": {
-                    "id": 0,
+                "Start floating box": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "bb | fk | dt",
+                    "am_rules": "rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box first hallway": {
+                    "id": 2,
+                    "checkpoint": 3,
+                    "fm_rules": "fk | dt"
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Dot-chain": {
+                    "id": 3,
+                    "checkpoint": 4,
+                    "fm_rules": "bb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box second hallway": {
+                    "id": 4,
+                    "checkpoint": 5,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "NONE",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "RGB second hallway": {
+                    "id": 5,
+                    "checkpoint": 5,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box geyser room": {
+                    "id": 6,
+                    "checkpoint": 5,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "NONE",
                 },
             },
             "Strawberry": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box by stony 1": {
+                    "id": 1,
+                    "checkpoint": 1,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb&f",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box by stony 2": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On geyser": {
+                    "id": 3,
+                    "checkpoint": 6,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On rail third hallway 1": {
+                    "id": 4,
+                    "checkpoint": 9,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On rail third hallway 2": {
+                    "id": 5,
+                    "checkpoint": 10,
                 },
             },
             "Orange": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On slope": {
+                    "id": 1,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Over ramp": {
+                    "id": 2,
+                    "checkpoint": 2,
+                    "fm_rules": "rr",
+                    "am_rules": "NONE",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box first hallway 1": {
+                    "id": 3,
+                    "checkpoint": 3,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb&f",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box first hallway 2": {
+                    "id": 4,
+                    "checkpoint": 3,
+                    "fm_rules": "fk | dt",
                 },
             },
             "Apple": {
-                "": {
-                    "id": 0,
+                "Start floating box": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "bb | fk | dt",
+                    "ag_rules": "rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Over ramp third hallway": {
+                    "id": 2,
+                    "checkpoint": 8,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On rail third hallway 1": {
+                    "id": 3,
+                    "checkpoint": 9,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On rail third hallway 2": {
+                    "id": 4,
+                    "checkpoint": 9,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On rail third hallway 3": {
+                    "id": 5,
+                    "checkpoint": 10,
                 },
             },
             "Melon": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "First stony": {
+                    "id": 1,
+                    "checkpoint": 1,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "First hallway cavern lone platform": {
+                    "id": 2,
+                    "checkpoint": 3,
+                    "fm_rules": "sbb | f",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On geyser": {
+                    "id": 3,
+                    "checkpoint": 6,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Second stony": {
+                    "id": 4,
+                    "checkpoint": 7,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On rail third hallway": {
+                    "id": 5,
+                    "checkpoint": 10,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box rising lava room": {
+                    "id": 6,
+                    "checkpoint": 11,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box by goal": {
+                    "id": 7,
+                    "checkpoint": 11,
                 },
             },
             "Galaxian" :{
@@ -2469,129 +2634,151 @@ level_data = {
         },
         "Collectibles":{
             "Cherry": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box above bridge": {
+                    "id": 1,
+                    "checkpoint": 1,
+                    "fm_rules": "bb | fk",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On rock rising lava room": {
+                    "id": 2,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "By Neander-Pacs": {
+                    "id": 3,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Rising/lowering platforms before ghosts": {
+                    "id": 4,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box second rolling pillar 1": {
+                    "id": 5,
+                    "checkpoint": 4,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box second rolling pillar 2": {
+                    "id": 6,
+                    "checkpoint": 4,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box second rolling pillar 3": {
+                    "id": 7,
+                    "checkpoint": 4,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Stony after second rolling pillar": {
+                    "id": 8,
+                    "checkpoint": 5,
                 },
             },
             "Strawberry": {
-                "": {
-                    "id": 0,
+                "Box behind start": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
+                "Floating box start": {
+                    "id": 2,
                     "checkpoint": 0,
+                    "fm_rules": "fk | dt"
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Higher stony": {
+                    "id": 3,
+                    "checkpoint": 2,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box second rolling pillar": {
+                    "id": 4,
+                    "checkpoint": 4,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Above fan 1": {
+                    "id": 5,
+                    "checkpoint": 7,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Above fan 2": {
+                    "id": 6,
+                    "checkpoint": 7,
                 },
             },
             "Orange": {
-                "": {
-                    "id": 0,
+                "Box behind start": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
+                "Floating box start": {
+                    "id": 2,
                     "checkpoint": 0,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Lower stony": {
+                    "id": 3,
+                    "checkpoint": 2,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box rising lava room": {
+                    "id": 4,
+                    "checkpoint": 2,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "High rock rising lava room": {
+                    "id": 5,
+                    "checkpoint": 2,
+                    "fm_rules": "sbb",
+                    "am_rules": "bb",
                 },
             },
             "Apple": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box rising lava room": {
+                    "id": 1,
+                    "checkpoint": 2,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Rising/lowering platform hallway": {
+                    "id": 2,
+                    "checkpoint": 6,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box rising/lowering platform hallway": {
+                    "id": 3,
+                    "checkpoint": 6,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On slide 1": {
+                    "id": 4,
+                    "checkpoint": 8,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On slide 2": {
+                    "id": 5,
+                    "checkpoint": 9,
                 },
             },
             "Melon": {
-                "": {
-                    "id": 0,
+                "Floating box start": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "bb | fk | dt",
+                    "am_rules": "rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "High rock rising lava room": {
+                    "id": 2,
+                    "checkpoint": 2,
+                    "fm_rules": "sbb",
+                    "am_rules": "bb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Rising/lowering platform hallway": {
+                    "id": 3,
+                    "checkpoint": 6,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box high in fan room": {
+                    "id": 4,
+                    "checkpoint": 7,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On slide": {
+                    "id": 5,
+                    "checkpoint": 8,
                 },
             },
             "Galaxian" :{
@@ -2670,105 +2857,108 @@ level_data = {
         },
         "Collectibles":{
             "Cherry": {
-                "": {
-                    "id": 0,
+                "Box behind start": {
+                    "id": 1,
+                    "checkpoint": 0,
+                    "fm_rules": "dk | fk | dt",
+                },
+                "Arch at start": {
+                    "id": 2,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Small cave": {
+                    "id": 3,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On small rock": {
+                    "id": 4,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On ledge": {
+                    "id": 5,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
-                },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box on rock": {
+                    "id": 6,
+                    "checkpoint": 1,
+                    "fm_rules": "dk | fk | dt",
                 },
             },
             "Strawberry": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Pac-dots by fish 1": {
+                    "id": 1,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Pac-dots by fish 2": {
+                    "id": 2,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Ledge near ghosts": {
+                    "id": 3,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "In tunnel": {
+                    "id": 4,
+                    "checkpoint": 3,
                 },
             },
             "Orange": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Small cave": {
+                    "id": 1,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Hole by ship": {
+                    "id": 2,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "By ship": {
+                    "id": 3,
+                    "checkpoint": 4,
                 },
             },
             "Apple": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Jet stream by gate": {
+                    "id": 1,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "In tunnel": {
+                    "id": 2,
+                    "checkpoint": 2,
+                    "fm_rules": "dk",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On ledge by jellyfish": {
+                    "id": 3,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Jet stream by jellyfish": {
+                    "id": 4,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Hole by ship": {
+                    "id": 5,
+                    "checkpoint": 4,
                 },
             },
             "Melon": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "In tunnel": {
+                    "id": 1,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Jet stream by jellyfish": {
+                    "id": 2,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Arch by ship": {
+                    "id": 3,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box on ship": {
+                    "id": 4,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Jet stream tunnel": {
+                    "id": 5,
+                    "checkpoint": 4,
                 },
             },
             "Galaxian" :{
@@ -2824,97 +3014,100 @@ level_data = {
         },
         "Collectibles":{
             "Cherry": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "First wild shark": {
+                    "id": 1,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Before first ghosts": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "dk | fk",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box in circle room": {
+                    "id": 3,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Final room": {
+                    "id": 4,
+                    "checkpoint": 7,
                 },
             },
             "Strawberry": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Pipe before jellyfish 1": {
+                    "id": 1,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Pipe before jellyfish 2": {
+                    "id": 2,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "In jellyfish": {
+                    "id": 3,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Dark shark room": {
+                    "id": 4,
+                    "checkpoint": 5,
                 },
             },
             "Orange": {
-                "": {
-                    "id": 0,
+                "Ledge at start": {
+                    "id": 1,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box by first wild shark": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "dk | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Circle room 1": {
+                    "id": 3,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Circle room 2": {
+                    "id": 4,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Wild shark hallway": {
+                    "id": 5,
+                    "checkpoint": 3,
                 },
             },
             "Apple": {
-                "": {
-                    "id": 0,
+                "Start": {
+                    "id": 1,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box by first wild shark": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "dk | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box by first ghosts": {
+                    "id": 3,
+                    "checkpoint": 2,
                 },
             },
             "Melon": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "In jellyfish": {
+                    "id": 1,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box by jellyfish": {
+                    "id": 2,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Dark shark room": {
+                    "id": 3,
+                    "checkpoint": 5,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box final room by pipes": {
+                    "id": 4,
+                    "checkpoint": 7,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box final room by stalagmites": {
+                    "id": 5,
+                    "checkpoint": 7,
                 },
             },
             "Galaxian" :{
@@ -2951,82 +3144,87 @@ level_data = {
     },
     "Yellow Pac-Marine": {
         "id": 19,
-        "Checkpoints": {},
+        "Checkpoints": {
+            1: {},
+            2: {},
+            3: {},
+            4: {},
+        },
         "Clear": {},
         "Gold Medal": {},
         "Collectibles":{
             "Cherry": {
-                "": {
-                    "id": 0,
+                "Checkpoint 0 between bombs": {
+                    "id": 1,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 1": {
+                    "id": 2,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 4": {
+                    "id": 3,
+                    "checkpoint": 4,
                 },
             },
             "Strawberry": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 1 before power bomb": {
+                    "id": 1,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 1 quad ghost waves": {
+                    "id": 2,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 2 between walls": {
+                    "id": 3,
+                    "checkpoint": 2,
                 },
             },
             "Orange": {
-                "": {
-                    "id": 0,
+                "Checkpoint 0 between bombs": {
+                    "id": 1,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
+                "Checkpoint 0 below pipe": {
+                    "id": 2,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 4": {
+                    "id": 3,
+                    "checkpoint": 4,
                 },
             },
             "Apple": {
-                "": {
-                    "id": 0,
+                "Checkpoint 0 above pipe": {
+                    "id": 1,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 2 between walls": {
+                    "id": 2,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 3 fans": {
+                    "id": 3,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 4": {
+                    "id": 4,
+                    "checkpoint": 4,
                 },
             },
             "Melon": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 1 far right": {
+                    "id": 1,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 1 after power bomb": {
+                    "id": 2,
+                    "checkpoint": 1,
                 },
-                "Look, I don't know what you expected with these location names. 'OH! It's the fruit that's near this object after x ghost ships before this thing and after that thing!' NO. THAT'S DUMB. THESE LOCATIONS ARE DUMB. YELLOW PAC-MARINE IS DUMB. IT'S BETTER THAN THE ORIGINAL BUT STILL. Enjoy your check, I hope it's useful.": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Look, I don't know what you expected with these location names. 'OH! It's the fruit that's near this object after x ghost ships before this thing and after that thing!' NO. THAT'S DUMB. THESE LOCATIONS ARE DUMB. YELLOW PAC-MARINE IS DUMB. IT'S BETTER THAN THE ORIGINAL BUT STILL. Enjoy your item, I hope it's useful.": {
+                    "id": 3,
+                    "checkpoint": 4,
                 },
             },
             "Galaxian" : {}
@@ -3085,89 +3283,118 @@ level_data = {
         },
         "Collectibles":{
             "Cherry": {
-                "": {
-                    "id": 0,
+                "Floating box after start bats": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "sbb | fk | dt",
                 },
-                "": {
-                    "id": 0,
+                "Floating box first rails": {
+                    "id": 2,
                     "checkpoint": 0,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb&f",
+                    "ag_rules": "sbb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box spiked bars": {
+                    "id": 3,
+                    "checkpoint": 5,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb",
                 },
             },
             "Strawberry": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box winding rail": {
+                    "id": 1,
+                    "checkpoint": 3,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb&f",
+                    "ag_rules": "sbb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box after corkscrew": {
+                    "id": 2,
+                    "checkpoint": 4,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Triple rails": {
+                    "id": 3,
+                    "checkpoint": 6,
                 },
             },
             "Orange": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box rails with bats": {
+                    "id": 1,
+                    "checkpoint": 1,
+                    "fm_rules": "sbb | fk | dt",
                 },
             },
             "Apple": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On rail by bats": {
+                    "id": 1,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Near beetles": {
+                    "id": 2,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box winding rail": {
+                    "id": 3,
+                    "checkpoint": 3,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb&f",
+                    "ag_rules": "sbb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Corkscrew": {
+                    "id": 4,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box triple rails after corkscrew": {
+                    "id": 5,
+                    "checkpoint": 4,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb&f",
+                    "ag_rules": "sbb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box before final ramp": {
+                    "id": 6,
+                    "checkpoint": 5,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb&f",
+                    "ag_rules": "sbb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Before end slanted platforms": {
+                    "id": 7,
+                    "checkpoint": 6,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box end triple rails": {
+                    "id": 8,
+                    "checkpoint": 6,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb&f",
+                    "ag_rules": "sbb",
                 },
             },
             "Melon": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Near beetles": {
+                    "id": 1,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box winding rail": {
+                    "id": 2,
+                    "checkpoint": 3,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb&f",
+                    "ag_rules": "sbb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box spiked bars": {
+                    "id": 3,
+                    "checkpoint": 5,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Triple rails": {
+                    "id": 4,
+                    "checkpoint": 6,
                 },
             },
             "Galaxian" :{
@@ -3246,113 +3473,131 @@ level_data = {
         },
         "Collectibles": {
             "Cherry": {
-                "": {
-                    "id": 0,
+                "Floating box bridge before start": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "bb | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On block spike": {
+                    "id": 2,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box by rising platforms": {
+                    "id": 3,
+                    "checkpoint": 2,
+                    "fm_rules": "rr | fk | dt | f",
+                    "am_rules": "NONE",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box below ramp": {
+                    "id": 4,
+                    "checkpoint": 5,
                 },
             },
             "Strawberry": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box after maze 1": {
+                    "id": 1,
+                    "checkpoint": 2,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb | rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Maze 2": {
+                    "id": 2,
+                    "checkpoint": 4,
+                    "fm_rules": "bb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box near button above log swings": {
+                    "id": 3,
+                    "checkpoint": 5,
+                    "fm_rules": "bb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box before maze 3 1": {
+                    "id": 4,
+                    "checkpoint": 5,
+                    "fm_rules": "rr&fk | rr&dt",
+                    "am_rules": "rr | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box before maze 3 2": {
+                    "id": 5,
+                    "checkpoint": 5,
+                    "fm_rules": "rr&fk | rr&dt",
+                    "am_rules": "rr | dt",
                 },
             },
             "Orange": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box below rising platforms": {
+                    "id": 1,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Maze 2": {
+                    "id": 2,
+                    "checkpoint": 4,
+                    "fm_rules": "bb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "High rail": {
+                    "id": 3,
+                    "checkpoint": 8,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box lower ledge by spiders": {
+                    "id": 4,
+                    "checkpoint": 8,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Dot-chain": {
+                    "id": 5,
+                    "checkpoint": 8,
                 },
             },
             "Apple": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box after maze 1": {
+                    "id": 1,
+                    "checkpoint": 2,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb | rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Gap by rising platforms": {
+                    "id": 2,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box below second ghosts": {
+                    "id": 3,
+                    "checkpoint": 5,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Rail after maze 3": {
+                    "id": 4,
+                    "checkpoint": 8,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Lone platform": {
+                    "id": 5,
+                    "checkpoint": 8,
                 },
             },
             "Melon": {
-                "": {
-                    "id": 0,
+                "Ledge at start": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "bb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box above rising platforms": {
+                    "id": 2,
+                    "checkpoint": 2,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Tall platform before maze 2": {
+                    "id": 3,
+                    "checkpoint": 3,
+                    "fm_rules": "sbb",
+                    "am_rules": "fk | dt | f",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box below ramp": {
+                    "id": 4,
+                    "checkpoint": 5,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Maze 3": {
+                    "id": 5,
+                    "checkpoint": 6,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Ledge near goal": {
+                    "id": 6,
+                    "checkpoint": 9,
                 },
             },
             "Galaxian": {}
@@ -3423,117 +3668,135 @@ level_data = {
         },
         "Collectibles":{
             "Cherry": {
-                "": {
-                    "id": 0,
+                "Start slide": {
+                    "id": 1,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box rotating platforms after ghosts": {
+                    "id": 2,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Button on mid rotating platforms": {
+                    "id": 3,
+                    "checkpoint": 5,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box after B-Doings": {
+                    "id": 4,
+                    "checkpoint": 6,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Button late rotating platforms": {
+                    "id": 5,
+                    "checkpoint": 10,
                 },
             },
             "Strawberry": {
-                "": {
-                    "id": 0,
+                "Start slide": {
+                    "id": 1,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box above sinking log": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Early button": {
+                    "id": 3,
+                    "checkpoint": 1,
+                    "fm_rules": "bb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Rolling and swinging logs": {
+                    "id": 4,
+                    "checkpoint": 5,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Button late rotating platforms": {
+                    "id": 5,
+                    "checkpoint": 10,
                 },
             },
             "Orange": {
-                "": {
-                    "id": 0,
+                "Start slide": {
+                    "id": 1,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box early side path": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box spiral side path": {
+                    "id": 3,
+                    "checkpoint": 2,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box before first ghosts": {
+                    "id": 4,
+                    "checkpoint": 2,
+                    "fm_rules": "bb | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box split path": {
+                    "id": 5,
+                    "checkpoint": 5,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb | rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Button on mid rotating platforms": {
+                    "id": 6,
+                    "checkpoint": 5,
                 },
             },
             "Apple": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box early side path with button": {
+                    "id": 1,
+                    "checkpoint": 1,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box split path rotating platforms": {
+                    "id": 2,
+                    "checkpoint": 5,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb | rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Rolling and swinging logs": {
+                    "id": 3,
+                    "checkpoint": 5,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box before second ghosts": {
+                    "id": 4,
+                    "checkpoint": 7,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Small log after second ghosts": {
+                    "id": 5,
+                    "checkpoint": 8,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Button late rotating platforms": {
+                    "id": 6,
+                    "checkpoint": 10,
                 },
             },
             "Melon": {
-                "": {
-                    "id": 0,
+                "Floating box after slide": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box rolling log side path": {
+                    "id": 2,
+                    "checkpoint": 4,
+                    "fm_rules": "sbb&f",
+                    "am_rules": "sbb&fk | fk&f | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box after rolling logs": {
+                    "id": 3,
+                    "checkpoint": 4,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb | rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Small log after ramp": {
+                    "id": 4,
+                    "checkpoint": 9,
+                    "fm_rules": "rr | f",
+                    "am_rules": "fk | dt | sbb",
                 },
             },
             "Galaxian" :{
@@ -3625,117 +3888,146 @@ level_data = {
         },
         "Collectibles": {
             "Cherry": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Above rock by first ghosts": {
+                    "id": 1,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Dots around trap": {
+                    "id": 2,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box pond": {
+                    "id": 3,
+                    "checkpoint": 3,
+                    "fm_rules": "rr | fk | dt",
+                    "am_rules": "NONE",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box start of lake": {
+                    "id": 4,
+                    "checkpoint": 4,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box lake": {
+                    "id": 5,
+                    "checkpoint": 5,
+                    "fm_rules": "sbb | fk | dt",
                 },
             },
             "Strawberry": {
-                "": {
-                    "id": 0,
+                "Box on ledge": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Above rock by first ghosts": {
+                    "id": 2,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box above mid barrels": {
+                    "id": 3,
+                    "checkpoint": 3,
+                    "fm_rules": "fk | dt | rr",
+                    "am_rules": "NONE",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box pond": {
+                    "id": 4,
+                    "checkpoint": 3,
+                    "fm_rules": "rr",
+                    "am_rules": "NONE"
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box lake": {
+                    "id": 5,
+                    "checkpoint": 4,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box end lake": {
+                    "id": 6,
+                    "checkpoint": 6,
+                    "am_rules": "sbb | rr | fk | dt",
                 },
             },
             "Orange": {
-                "": {
-                    "id": 0,
+                "Box across crevice": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On tree by button": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "bb | rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Above rock by first ghosts": {
+                    "id": 3,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "In rock": {
+                    "id": 4,
+                    "checkpoint": 2,
+                    "fm_rules": "sbb | fk | dt | rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Dots around trap": {
+                    "id": 5,
+                    "checkpoint": 2,
                 },
             },
             "Apple": {
-                "": {
-                    "id": 0,
+                "Box behind start": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box before early barrels": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb | rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box early barrels": {
+                    "id": 3,
+                    "checkpoint": 1,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb&f | rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "On tree by button": {
+                    "id": 4,
+                    "checkpoint": 1,
+                    "fm_rules": "bb | rr",
                 },
             },
             "Melon": {
-                "": {
-                    "id": 0,
+                "Start bear": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "rr | fk | dt",
+                    "am_rules": "NONE",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "High ledge by ghosts": {
+                    "id": 2,
+                    "checkpoint": 2,
+                    "fm_rules": "sbb",
+                    "am_rules": "bb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Dots around trap": {
+                    "id": 3,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "High floating box pond": {
+                    "id": 4,
+                    "checkpoint": 3,
+                    "fm_rules": "sbb&fk | sbb&dt",
+                    "am_rules": "NONE",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box barrel slopes": {
+                    "id": 5,
+                    "checkpoint": 5,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "End bear": {
+                    "id": 6,
+                    "checkpoint": 6,
                 },
             },
             "Galaxian": {}
@@ -3826,129 +4118,144 @@ level_data = {
         },
         "Collectibles": {
             "Cherry": {
-                "": {
-                    "id": 0,
+                "Box behind start": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Short branch after angled B-Doings": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "bb&rr",
+                    "am_rules": "bb&f | sbb&fk",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Cherry above saws 1": {
+                    "id": 3,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Cherry above saws 2": {
+                    "id": 4,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Cherry above saws 3": {
+                    "id": 5,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Cherry above saws 4": {
+                    "id": 6,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box on tree after moving platforms": {
+                    "id": 7,
+                    "checkpoint": 6,
                 },
             },
             "Strawberry": {
-                "": {
-                    "id": 0,
+                "Floating box third tree": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "bb | rr | fk | dt"
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Hollow tree 1": {
+                    "id": 2,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Hollow tree 2": {
+                    "id": 3,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box on tall tree": {
+                    "id": 4,
+                    "checkpoint": 3,
+                    "am_rules": "sbb&fk&dt | bb&f",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Rope slide": {
+                    "id": 5,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "By ghosts": {
+                    "id": 6,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Moving platforms": {
+                    "id": 7,
+                    "checkpoint": 5,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box before chest": {
+                    "id": 8,
+                    "checkpoint": 6,
+                    "fm_rules": "sbb | fk | dt",
+                    "am_rules": "NONE",
                 },
             },
             "Orange": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box after hollow tree": {
+                    "id": 1,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box by saws": {
+                    "id": 2,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Moving platforms 1": {
+                    "id": 3,
+                    "checkpoint": 5,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Moving platforms 2": {
+                    "id": 4,
+                    "checkpoint": 5,
                 },
             },
             "Apple": {
-                "": {
-                    "id": 0,
+                "Floating box first tree": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "bb&rr | sbb&f | fk | dt",
                 },
-                "": {
-                    "id": 0,
+                "Floating box second tree": {
+                    "id": 2,
                     "checkpoint": 0,
+                    "fm_rules": "sbb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box on second tree": {
+                    "id": 3,
+                    "checkpoint": 1,
+                    "fm_rules": "bb&rr",
+                    "am_rules": "bb&f | sbb&fk",
                 },
             },
             "Melon": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box on lone tree": {
+                    "id": 1,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box above tall tree": {
+                    "id": 2,
+                    "checkpoint": 3,
+                    "fm_rules": "sbb&fk | sbb&dt",
+                    "am_rules": "sbb&fk&f | dt&f | sbb&fk&dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Rope slide": {
+                    "id": 3,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "By ghosts": {
+                    "id": 4,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box by bats": {
+                    "id": 5,
+                    "checkpoint": 6,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box by bats": {
+                    "id": 6,
+                    "checkpoint": 6,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box before goal": {
+                    "id": 7,
+                    "checkpoint": 8,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "NONE",
                 },
             },
             "Galaxian": {}
@@ -4034,121 +4341,136 @@ level_data = {
         },
         "Collectibles": {
             "Cherry": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 1 after orange": {
+                    "id": 1,
+                    "checkpoint": 1,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 1 after strawberry": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 1 after orange": {
+                    "id": 3,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 2": {
+                    "id": 4,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 4": {
+                    "id": 5,
+                    "checkpoint": 4,
+                    "fm_rules": "fk | dt",
                 },
             },
             "Strawberry": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 1 before orange": {
+                    "id": 1,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 1 after floating box": {
+                    "id": 2,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 1 after cherry": {
+                    "id": 3,
+                    "checkpoint": 1,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 4": {
+                    "id": 4,
+                    "checkpoint": 4,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 5": {
+                    "id": 5,
+                    "checkpoint": 5,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 5": {
+                    "id": 6,
+                    "checkpoint": 5,
+                    "fm_rules": "fk | dt",
                 },
             },
             "Orange": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 1": {
+                    "id": 1,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 1 after floating box": {
+                    "id": 2,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Side floating box checkpoint 2": {
+                    "id": 3,
+                    "checkpoint": 2,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Side floating box checkpoint 2 with cherry": {
+                    "id": 4,
+                    "checkpoint": 2,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 3": {
+                    "id": 5,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 6": {
+                    "id": 6,
+                    "checkpoint": 6,
+                    "fm_rules": "fk | dt",
                 },
             },
             "Apple": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 3": {
+                    "id": 1,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 4": {
+                    "id": 2,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 5": {
+                    "id": 3,
+                    "checkpoint": 5,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Checkpoint 6": {
+                    "id": 4,
+                    "checkpoint": 6,
                 },
             },
             "Melon": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 2": {
+                    "id": 1,
+                    "checkpoint": 2,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 3": {
+                    "id": 2,
+                    "checkpoint": 3,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Side floating box checkpoint 4": {
+                    "id": 3,
+                    "checkpoint": 4,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 4": {
+                    "id": 4,
+                    "checkpoint": 4,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 5": {
+                    "id": 5,
+                    "checkpoint": 5,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box checkpoint 6": {
+                    "id": 6,
+                    "checkpoint": 6,
+                    "fm_rules": "fk | dt",
                 },
             },
             "Galaxian": {}
@@ -4245,125 +4567,141 @@ level_data = {
         },
         "Collectibles": {
             "Cherry": {
-                "": {
-                    "id": 0,
+                "Behind start": {
+                    "id": 1,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
+                "Floating box start": {
+                    "id": 2,
                     "checkpoint": 0,
+                    "fm_rules": "bb | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box by second stony": {
+                    "id": 3,
+                    "checkpoint": 3,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Dot-chain": {
+                    "id": 4,
+                    "checkpoint": 4,
+                    "fm_rules": "bb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box second hallway": {
+                    "id": 5,
+                    "checkpoint": 5,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "NONE",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box lava geyser room": {
+                    "id": 6,
+                    "checkpoint": 5,
                 },
             },
             "Strawberry": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box first stony 1": {
+                    "id": 1,
+                    "checkpoint": 1,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb&f",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box first stony 2": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "First hallway lava": {
+                    "id": 3,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Lava geyser": {
+                    "id": 4,
+                    "checkpoint": 5,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Ledge hallway 1": {
+                    "id": 5,
+                    "checkpoint": 8,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Ledge hallway 2": {
+                    "id": 6,
+                    "checkpoint": 9,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Ledge hallway 3": {
+                    "id": 7,
+                    "checkpoint": 9,
                 },
             },
             "Orange": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Slide before stony": {
+                    "id": 1,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Over ramp": {
+                    "id": 2,
+                    "checkpoint": 2,
+                    "fm_rules": "rr",
+                    "am_rules": "NONE",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box first hallway 1": {
+                    "id": 3,
+                    "checkpoint": 3,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box first hallway 2": {
+                    "id": 4,
+                    "checkpoint": 3,
+                    "fm_rules": "fk | dt",
                 },
             },
             "Apple": {
-                "": {
-                    "id": 0,
+                "Floating box start": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "bb | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Rising/lowering platforms": {
+                    "id": 2,
+                    "checkpoint": 7,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Ledge hallway 1": {
+                    "id": 3,
+                    "checkpoint": 8,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Ledge hallway 2": {
+                    "id": 4,
+                    "checkpoint": 8,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Ledge hallway 3": {
+                    "id": 5,
+                    "checkpoint": 9,
                 },
             },
             "Melon": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "First stony": {
+                    "id": 1,
+                    "checkpoint": 1,
+                    "fm_rules": "bb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Second stony": {
+                    "id": 2,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Lava geyser": {
+                    "id": 3,
+                    "checkpoint": 5,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Ledge hallway": {
+                    "id": 4,
+                    "checkpoint": 9,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box rising lava room 1": {
+                    "id": 5,
+                    "checkpoint": 10,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box rising lava room 2": {
+                    "id": 6,
+                    "checkpoint": 10,
+                    "fm_rules": "fk | dt",
                 },
             },
             "Galaxian": {}
@@ -4446,105 +4784,110 @@ level_data = {
         },
         "Collectibles": {
             "Cherry": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "By first wild shark": {
+                    "id": 1,
+                    "checkpoint": 1,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box by first wild shark": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "dk | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "After first wild shark": {
+                    "id": 3,
+                    "checkpoint": 1,
+                    "fm_rules": "dk | fk",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Pipe before jellyfish": {
+                    "id": 4,
+                    "checkpoint": 3,
                 },
             },
             "Strawberry": {
-                "": {
-                    "id": 0,
+                "Early box": {
+                    "id": 1,
                     "checkpoint": 0,
+                    "fm_rules": "dk | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Circle room": {
+                    "id": 2,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box in circle room": {
+                    "id": 3,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "In jellyfish": {
+                    "id": 4,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Dark shark room": {
+                    "id": 5,
+                    "checkpoint": 4,
                 },
             },
             "Orange": {
-                "": {
-                    "id": 0,
+                "Start": {
+                    "id": 1,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box by first wild shark": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "dk | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box by first ghosts": {
+                    "id": 3,
+                    "checkpoint": 2,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Circle room": {
+                    "id": 4,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Wild shark hallway": {
+                    "id": 5,
+                    "checkpoint": 3,
                 },
             },
             "Apple": {
-                "": {
-                    "id": 0,
+                "Start": {
+                    "id": 1,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box by first wild shark": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "dk | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Pipe before jellyfish": {
+                    "id": 3,
+                    "checkpoint": 3,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Final room": {
+                    "id": 4,
+                    "checkpoint": 6,
                 },
             },
             "Melon": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "In jellyfish": {
+                    "id": 1,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box by jellyfish": {
+                    "id": 2,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Small tunnel dark room": {
+                    "id": 3,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box left side final room": {
+                    "id": 4,
+                    "checkpoint": 6,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box behind stalagmites final room": {
+                    "id": 5,
+                    "checkpoint": 6,
                 },
             },
             "Galaxian": {}
@@ -4628,117 +4971,136 @@ level_data = {
         },
         "Collectibles": {
             "Cherry": {
-                "": {
-                    "id": 0,
+                "Start slide": {
+                    "id": 1,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box rotating platforms after ghosts": {
+                    "id": 2,
+                    "checkpoint": 4,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Split path button rotating platforms": {
+                    "id": 3,
+                    "checkpoint": 5,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box high seesaw": {
+                    "id": 4,
+                    "checkpoint": 6,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Button end rotating platforms": {
+                    "id": 5,
+                    "checkpoint": 10,
                 },
             },
             "Strawberry": {
-                "": {
-                    "id": 0,
+                "Start slide": {
+                    "id": 1,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box above log": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Side path button": {
+                    "id": 3,
+                    "checkpoint": 1,
+                    "fm_rules": "bb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Split path seesaw": {
+                    "id": 4,
+                    "checkpoint": 5,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Button end rotating platforms": {
+                    "id": 5,
+                    "checkpoint": 10,
                 },
             },
             "Orange": {
-                "": {
-                    "id": 0,
+                "Start slide": {
+                    "id": 1,
                     "checkpoint": 0,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box side path": {
+                    "id": 2,
+                    "checkpoint": 1,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box curved side path": {
+                    "id": 3,
+                    "checkpoint": 2,
+                    "fm_rules": "bb | rr | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box before first ghosts": {
+                    "id": 4,
+                    "checkpoint": 2,
+                    "fm_rules": "bb | fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box split path above seesaws": {
+                    "id": 5,
+                    "checkpoint": 5,
+                    "fm_rules": "fk | dt",
+                    "am_rules": "sbb&f",
+                    "ag_rules": "sbb",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Split path button rotating platforms": {
+                    "id": 6,
+                    "checkpoint": 5,
                 },
             },
             "Apple": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box side path": {
+                    "id": 1,
+                    "checkpoint": 1,
+                    "fm_rules": "fk | dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box rotating platforms": {
+                    "id": 2,
+                    "checkpoint": 5,
+                    "fm_rules": "sbb | fk | dt",
+                    "am_rules": "rr",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Split path seesaw": {
+                    "id": 3,
+                    "checkpoint": 5,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box before second ghosts": {
+                    "id": 4,
+                    "checkpoint": 7,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box after second ghosts": {
+                    "id": 5,
+                    "checkpoint": 8,
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Button end rotating platforms": {
+                    "id": 6,
+                    "checkpoint": 10,
                 },
             },
             "Melon": {
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box above seesaw": {
+                    "id": 1,
+                    "checkpoint": 1,
+                    "fm_rules": "fk | bb&dt",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Box side path across seesaw": {
+                    "id": 2,
+                    "checkpoint": 4,
+                    "fm_rules": "sbb",
+                    "am_rules": "fk | dt | f",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box after log swings": {
+                    "id": 3,
+                    "checkpoint": 4,
+                    "fm_rules": "rr | fk | dt",
+                    "am_rules": "sbb&f",
                 },
-                "": {
-                    "id": 0,
-                    "checkpoint": 0,
+                "Floating box after ramp": {
+                    "id": 4,
+                    "checkpoint": 9,
+                    "fm_rules": "rr&fk | rr&dt | fk&f | dt&f",
+                    "am_rules": "fk | dt",
                 },
             },
             "Galaxian": {}

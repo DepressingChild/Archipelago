@@ -179,11 +179,12 @@ def set_location_rules(world: PMW2RepacWorld) -> None:
                         for collectibleLocation, collectibleData in ruleData.items(): #yes this is hard to understand but ruleData is the dicts for each collectible type here
                             loc = level + " - " + check + " - " + collectibleLocation
                             rules_string = create_rule_string(world, collectibleData.items())
-
                             try:
                                 location = world.get_location(loc)
                                 # print(loc)
-                                world.set_rule(location, create_rule_with_strings(rules_string, loc, False))
+                                rule = create_rule_with_strings(rules_string, loc, False)
+                                world.set_rule(location, rule)
+                                #print(rule)
                             except KeyError:
                                 pass
                     else:
@@ -235,6 +236,7 @@ def create_rule_with_strings(rules_string: str, location: str, is_all_fruits: bo
     final_rule = False_()
     split_rules = rules_string.split(" | ")
     for rule in split_rules:
+        #print(rule, end=" ")
         single_rule = True_()
         if rule == "NONE":
             single_rules.append(single_rule)
@@ -250,8 +252,9 @@ def create_rule_with_strings(rules_string: str, location: str, is_all_fruits: bo
             single_rule = single_rule & rule_convert[move]
 
         single_rules.append(single_rule)
-
+    #print("")
     for rule in single_rules:
+        #print(rule, end=" ")
         final_rule = final_rule | rule
 
     if location.__contains__("Cherry"):
@@ -274,5 +277,7 @@ def create_rule_with_strings(rules_string: str, location: str, is_all_fruits: bo
         final_rule = final_rule & rule_convert["ms"]
         if location.__contains__("Melon - Field"):
             final_rule = final_rule & Has("Golden Melon")
-
+    #print("")
+    #print(location)
+    #print(final_rule)
     return final_rule

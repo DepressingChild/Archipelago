@@ -92,7 +92,13 @@ def create_locations(world: PMW2RepacWorld) -> None:
             for collectibleLocation, collectibleData in collectibles.items():
                 if "id" in collectibleData: #and world.options.galaxian_checks:
                     if "checkpoint" in collectibleData:
-                        region = world.get_region(level + " Checkpoint " + str(collectibleData["checkpoint"]))
+                        region: Region
+                        if collectibleData["checkpoint"] == 0:
+                            region = world.get_region(level)
+                        else:
+                            region = world.get_region(level + " Checkpoint " + str(collectibleData["checkpoint"]))
+                    if level != "Pac-Village" and collectibleSet != "Galaxian":
+                        offset += 40
                     location = PMW2RepacLocation(world.player, level + " - " + collectibleSet + " - " + collectibleLocation, collectibleData["id"] + offset, region)
                     region.locations.append(location)
 

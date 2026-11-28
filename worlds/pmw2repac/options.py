@@ -117,7 +117,7 @@ class StartingFruitSwitches(Range):
 
 class Fruitsanity(Toggle):
     """
-    Makes each fruit a check. Adds up to x checks depending on settings.
+    Makes each fruit a check. Adds up to 720 checks depending on settings.
     """
 
     display_name = "Fruitsanity"
